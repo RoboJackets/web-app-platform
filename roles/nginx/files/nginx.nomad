@@ -220,6 +220,8 @@ server {
 
   return 503;
 
+  access_log off;
+
   location = /robots.txt {
     default_type text/plain;
     return 200 "User-agent: *\nDisallow: /";
